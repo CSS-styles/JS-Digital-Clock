@@ -1,0 +1,49 @@
+/* -------------------------------
+   1. RESET ALL ELEMENTS
+   Remove default browser spacing
+   and make width/height calculations easier
+--------------------------------- */
+* {
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  box-sizing: border-box; /* Include padding/border in width/height */
+}
+/* -------------------------------
+   2. BODY STYLING
+   Fill screen & center content
+--------------------------------- */
+body {
+  height: 100vh; /* Take full viewport height */
+  display: flex; /* Activate flexbox layout */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  background: #0f172a; /* #0f172a color background */
+  color: #fff; /* White text color */
+  font-family: "Segoe UI"; /* Clean modern font */
+}
+/* -------------------------------
+   3. CLOCK CONTAINER
+   Center all text inside
+--------------------------------- */
+.clock-container {
+  text-align: center; /* Center all text inside */
+  cursor: default; /* Normal cursor*/
+}
+/* -------------------------------
+   4. TIME ELEMENT
+   Make the time large & bold
+--------------------------------- */
+.time {
+  font-size: 64px; /* Big font for easy reading */
+  font-weight: 700; /* Bold numbers */
+  margin-bottom: 12px; /* Space between time & date */
+  letter-spacing: 3px; /* Space between digits */
+}
+/* -------------------------------
+   5. DATE ELEMENT
+   Smaller & slightly faded
+--------------------------------- */
+.date {
+  font-size: 22px; /* Smaller font for date */
+  opacity: 0.8; /* Slight transparency */
+}
